@@ -10,6 +10,7 @@ The required dataset obtained from raw WAXS data (beta_data.npz) is included in 
 Core dependencies (`matplotlib`, `numpy`, `pandas`) are listed in `requirements.txt` and installed via prebuilt binary wheels (`--only-binary=:all:`) inside a virtual environment. These packages are all free and open source packages.
 #### Package websites
 For more information on these packages, visit:
+
 Matplotlib: (https://matplotlib.org/)  
 
 NumPy: (https://numpy.org/) 
