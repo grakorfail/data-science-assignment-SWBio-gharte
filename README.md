@@ -7,7 +7,12 @@ This script is designed to fulfil the individual assingment component of the Dat
 ### Dataset
 The required dataset obtained from raw WAXS data (beta_data.npz) is included in the repository - it is a dummy generated dataset based on point-level WAXS anisotropy measurements with columns including `eye_id`, `group` (`Non-glaucoma` vs. `Glaucoma`), ONH-relative coordinates (`x_mm`, `y_mm`), and `beta`. The underlying WAXS dataset on which the python script was built originates from rotation project work tied to an existing publication/manuscript and is not publicly redistributed in this repository to respect data-sharing and publication restrictions. The dummy dataset contains matching coordinate grids and eye-ID schema so the analysis pipeline can be run and tested reproducibly without exposing restricted data. **Note: the dataset needs to be generated using `make_dummy_daya.py`, which will create it inside the repository folder.**
 ### Packages
-Core dependencies (`matplotlib`, `numpy`, `pandas`) are listed in `requirements.txt` and installed via prebuilt binary wheels (`--only-binary=:all:`) inside a virtual environment.
+Core dependencies (`matplotlib`, `numpy`, `pandas`) are listed in `requirements.txt` and installed via prebuilt binary wheels (`--only-binary=:all:`) inside a virtual environment. 
+
+Matplotlib: (https://matplotlib.org/) — uses a BSD-compatible license based on the PSF license.   
+NumPy: (https://numpy.org/) — distributed under a BSD-3-Clause license 
+pandas: (https://pandas.pydata.org/) — distributed under the BSD 3-Clause License.   
+
 ### Script
 The main script, `simple_waxs_eda.py`, contains the analysis code. 
 
