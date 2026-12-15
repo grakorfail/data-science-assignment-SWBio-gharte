@@ -32,11 +32,11 @@ The main script, `simple_waxs_eda.py`, contains the analysis code.
 
 ## Setup & Run
 1. ### Clone Github Repository
-Open a terminal (or Command Prompt), clone the repository and change into the project directory first: `git clone https://github.com/grakorfail/sclera-waxs-anisotropy.git` 
+Open a terminal (or Command Prompt), clone the repository and change into the project directory first: `git clone https://github.com/grakorfail/data-science-assignment-SWBio-gharte.git` 
 
 2. ### Terminal + Virtual Environment 
-Navigate to the repository folder (`cd sclera-waxs-anisotropy`) and create a virtual environment. For Windows, for example, `python -m venv .venv` or `uv venv` then
-`.\.venv\Scripts\Activate.bat`. Your terminal should then display (sclera-waxs-anisotropy) before the command prompt.
+Navigate to the repository folder (`cd data-science-assingment-SWBio-gharte`) and create a virtual environment. For Windows, for example, `python -m venv .venv` or `uv venv` then
+`.\.venv\Scripts\Activate.bat`. Your terminal should then display `(data-science-assignment-SWBio-gharte)` before the command prompt.
 
 
 3. ### Upgrade `pip` and install requirements
